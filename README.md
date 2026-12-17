@@ -1,0 +1,68 @@
+# People finder test
+
+You have a company's website and the job titles you want. Which tool gives you the right person? We gave 29 tools the same 1,200 US companies, checked every name, and looked up a work email for the right ones. Run December 17, 2026.
+
+**We own ListMiner, one of the tools in this test.** Its results are here next to everyone else's, with the places it loses. Run the test yourself if you want to check us.
+
+## What we found
+
+A company counts as reached when the tool named a right person there and that person has a working email.
+
+| Tool | Companies reached | Names that were right | Cost per 1,000 people you can email |
+|---|---|---|---|
+| ListMiner (LinkedIn + website) | 60% | 68% | $30 |
+| Openmart | 57% | 77% | $98 |
+| Clay people search | 52% | 83% | $46 |
+| Descovo | 51% | 84% | $39 |
+| Fiber AI | 51% | 84% | $39 |
+| Surfe | 50% | 62% | $24 |
+| QuickEnrich | 48% | 67% | $13 |
+
+- **The top two are close to a tie.** They miss different companies, and together they reach 66%.
+- **Best value: QuickEnrich.** Check its names before you send.
+- **Cleanest names: Descovo and Fiber AI.** They are also the best for companies over 1,000 staff.
+- **Local businesses are hard.** The best tools reach 32% of them.
+
+The full ranking is in `data/ranking.csv`, and `page/index.html` is the results page. Open it in a browser.
+
+## What's in here
+
+| Folder | What it holds |
+|---|---|
+| `data/companies.csv` | The 1,200 companies, with niche, size and where each came from |
+| `data/ranking.csv`, `by-niche.csv`, `by-size.csv`, `pairs.csv` | The results |
+| `data/results-by-company.csv` | Each tool at each company: how many people it named, how many were right, how many had a working email |
+| `docs/methodology.md` | How we tested, how we counted, and what the test can't tell you |
+| `code/` | The scripts |
+
+There are no people in here, apart from businesses named after their owner. Names, emails and LinkedIn profiles stay on your own computer when you run it.
+
+## Run it yourself
+
+You need Python 3, [Claude Code](https://claude.com/claude-code) signed in (it reads the evidence about each person), and the keys in `.env.example`. Copy that file to `.env` and fill it in. No Python packages to install.
+
+```bash
+set -a; source .env; set +a
+cd code
+export CAP=5                       # stop after $5 on Treg
+
+python3 tools.py 6 apollo,icypeas,fiber   # 6 companies, 3 tools. Use "all" for all 1,200
+python3 people.py                  # first 3 people per tool and company
+python3 persons.py                 # one row per person, whoever found them
+python3 check/li2.py               # live LinkedIn profiles
+python3 check/find.py              # people without a profile: LinkedIn and Google search
+python3 check/judge.py             # do they work there now?
+python3 check/title_ok.py          # is it a job we asked for?
+python3 check/believable.py        # catches fake "owners" of big companies
+python3 check/status.py
+python3 check/emails.py right      # Findymail, then BounceBan
+python3 reach.py                   # the ranking
+```
+
+All of it on 1,200 companies cost us about $540 on Treg, 3,100 Clay credits, and 3,500 Findymail emails. People Data Labs and Lusha were $250 of that, so leave them out if money is tight. The scripts save as they go, so you can stop and start again.
+
+**Clay tools** (Clay, Surfe, Forager, Openmart) need the Clay command line tool. Run `python3 clay_build.py` once, then `python3 clay_run.py 6`. `CCAP` is the most credits it may spend.
+
+**To test another tool,** write its people to `code/extra.json` as a list of `{"tool","domain","name","title","li","co"}` and start from `people.py`. ListMiner goes in this way too. We ran it from its own code, which isn't public, but it has a [public API](https://listminer.com/docs/api).
+
+The sister test ranks tools that find the email once you have the name: [email-finder-test](https://github.com/johntannerworthington/email-finder-test).
