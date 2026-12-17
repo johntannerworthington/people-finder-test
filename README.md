@@ -10,20 +10,20 @@ A company counts as reached when the tool named a right person there and that pe
 
 | Tool | Companies reached | Names that were right | Cost per 1,000 people you can email |
 |---|---|---|---|
-| ListMiner (LinkedIn + website) | 60% | 68% | $30 |
 | Openmart | 57% | 77% | $98 |
 | Clay people search | 52% | 83% | $46 |
-| Descovo | 51% | 84% | $39 |
-| Fiber AI | 51% | 84% | $39 |
+| ListMiner | 52% | 60% | $26 |
+| Descovo | 51% | 83% | $39 |
+| Fiber AI | 51% | 83% | $39 |
 | Surfe | 50% | 62% | $24 |
 | QuickEnrich | 48% | 67% | $13 |
 
-- **Both searches combined** (owners, and sales and marketing leaders, averaged): Descovo and Fiber AI 58%, Lusha 57%, ListMiner 55%.
+- **Both searches combined** (owners, and sales and marketing leaders, averaged): Descovo and Fiber AI 58%, Lusha 57%, Surfe 55%, Clay 54%. ListMiner is 8th at 51%.
 - **All 30 tools sell emails,** some in the same step as the person and some as a second step. We ignored their own emails and used Findymail for everyone.
 - **Best value: QuickEnrich.** Check its names before you send.
 - **Cleanest names: Descovo and Fiber AI.** They are also the best for companies over 1,000 staff.
 - **For sales and marketing leaders the order changes.** See the second table.
-- **Local businesses are hard.** The best tools reach 32% of them.
+- **Local businesses are hard.** The best two, Openmart and ListMiner, reach about 32% of them. ListMiner costs $24 per 1,000 people there and Openmart $124.
 
 ### Sales and marketing leaders
 
@@ -36,9 +36,9 @@ The table above is for owners and top executives. We ran a second search at 400 
 | Fiber AI | 64% | 87% | $39 |
 | Data Legion | 60% | 83% | $26 |
 | Surfe | 60% | 73% | $21 |
-| ListMiner (15th of 27) | 51% | 77% | $27 |
+| ListMiner (17th of 27) | 50% | 79% | $25 |
 
-ListMiner reads titles in the order you type them, so "Director of Sales" misses people who write "Sales Director". If you use it for these jobs, type both.
+Two tips if you use ListMiner. It fills its spots from the top of your title list, so put the title you want most first. It also reads the words of a title in order, so "Director of Sales" misses people who write "Sales Director". Type both.
 
 The full ranking is in `data/ranking.csv`, and `page/index.html` is the results page. Open it in a browser.
 
@@ -79,6 +79,8 @@ python3 reach.py                   # the ranking
 
 All of it on 1,200 companies cost us about $540 on Treg, 3,100 Clay credits, and 3,500 Findymail emails. People Data Labs and Lusha were $250 of that, so leave them out if money is tight. The scripts save as they go, so you can stop and start again.
 
+**ListMiner** runs on its [public API](https://listminer.com/docs/api). Run `python3 listminer.py 6` before `people.py`. All 1,200 companies used 2,936 tokens, about $29.
+
 **Clay tools** (Clay, Surfe, Forager, Openmart) need the Clay command line tool. Run `python3 clay_build.py` once, then `python3 clay_run.py 6`. `CCAP` is the most credits it may spend.
 
 **The second search** (sales and marketing leaders) runs in its own folder, so the answers don't mix:
@@ -91,6 +93,6 @@ cd second-search/code              # then the same steps as above
 
 It cost us about $155 on Treg and 555 Clay credits, plus about $9 to check the names. We left out Openmart, which takes no job titles, and People Data Labs, which costs too much.
 
-**To test another tool,** write its people to `code/extra.json` as a list of `{"tool","domain","name","title","li","co"}` and start from `people.py`. ListMiner goes in this way too. We ran it from its own code, which isn't public, but it has a [public API](https://listminer.com/docs/api).
+**To test another tool,** write its people to `code/extra.json` as a list of `{"tool","domain","name","title","li","co"}` and start from `people.py`.
 
 The sister test ranks tools that find the email once you have the name: [email-finder-test](https://github.com/johntannerworthington/email-finder-test).

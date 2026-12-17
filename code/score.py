@@ -12,5 +12,3 @@ if __name__=='__main__':
         c=collections.Counter(s for L in D.values() for _,s in L); n=sum(c.values()); ok={d for d,L in D.items() if any(s=='right' for _,s in L)}; g=collections.Counter(C[d]['group'] for d in ok); k=n-c['unconfirmed']-c['hidden name']
         out.append((len(ok),t,len(D),n,round(100*c['right']/max(1,k)),dict(g),dict(c)))
     for o in sorted(out,reverse=True): print(*o)
-    for t in('lm_both',): 
-        ok={d for q in('lm_linkedin','lm_team') for d,L in R[q].items() if any(s=='right' for _,s in L)}; print(t,len(ok),collections.Counter(C[d]['group'] for d in ok))

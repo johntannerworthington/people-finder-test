@@ -1,6 +1,7 @@
 # Raw answers hold real people's names and emails. Never commit them.
 code/out/
 code/clay/
+code/listminer/
 code/*.json
 code/check/*.json
 code/check/*.jsonl

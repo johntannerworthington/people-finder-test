@@ -20,7 +20,7 @@
 - The second search used one list of 10 sales and marketing titles for every company, in `code/second_search/titles.py`.
 - **Openmart takes no job titles,** so it couldn't follow the same instructions.
 - **ListMiner matches titles broadly by design.** Most tools need every title typed out.
-- ListMiner has two sources, LinkedIn and the company's website. Its main row puts them together and still keeps 3 people per company.
+- **ListMiner ran through its public API,** with both of its people sources on: LinkedIn and the company's website. It can return 3 people from each. We kept the first 3 in the order it gave them, like every other tool.
 
 ## Who counts as right
 
@@ -42,12 +42,13 @@ The price to search these companies and get emails, divided by the right people 
 
 - **Search:** what Treg charged us, or Clay credits at $0.05 each for Clay, Surfe, Forager and Openmart. Blitz, AI Ark and LeadMagic use Treg's listed price.
 - **Emails:** $8.49 per 1,000, Findymail's list price.
-- **ListMiner:** $0.02 per person, its public price. That already includes the email.
+- **ListMiner:** $0.02 per person with an email, its public price. That already includes the email.
 - We only looked up emails for right people, so the cost assumes wrong names are just as likely to have one.
 
 ## What this test can't tell you
 
-- ListMiner ran from its own code, not the public app, and its app uses its own email finder.
+- Title order can matter. Every tool got the titles in the same order, starting with Owner. ListMiner fills its 3 spots from the top of that list, so at big companies it returned people with "owner" in their title before the CEO.
+- Counting ListMiner's own emails instead of Findymail's, it reached 624 companies instead of 619. We haven't done that check for the other tools.
 - LinkedIn was one of our main checks. That helps tools built on LinkedIn data, ListMiner included.
 - Findymail is both a tool in the ranking and the email finder for everyone.
 - Apollo's search hides last names until you pay, so some of its people couldn't be checked or emailed. That cost it 46 of 980 companies at most.
@@ -55,6 +56,10 @@ The price to search these companies and get emails, divided by the right people 
 - Each niche has 100 companies. A gap of a few points there can be luck.
 - The second search was for people who lead sales or marketing. Managers without a director, head, VP or chief title didn't count.
 - The second search had no check for made-up job claims. The main search did, for owners and top executives.
-- We didn't limit the country. 13% of the names in ListMiner's main row were outside the US, and most of those were wrong. Counting only people in the US, 74% of its names were right instead of 68%, and the top five stayed in the same order.
+- We didn't limit the country. 16% of ListMiner's names were outside the US, and most of those were wrong. Counting only people in the US, 67% of its names were right instead of 60%, and the top five stayed in the same order.
 - **LocalPipe** gives one person per search. We only ran the search for owners, at 1,186 companies, before we lost access. The other tools could return 3 people, so its place in the ranking understates it.
 - Nothing was sent.
+
+## Correction
+
+The first version of this page showed ListMiner at 60% for owners, in first place. For that run we used ListMiner's matching code directly instead of its public API. We have since run the public API on the same companies, and it reached 52%. That is what a customer gets, so it replaced the old number everywhere here.

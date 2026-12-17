@@ -54,7 +54,10 @@ def build():
         for x in N:
             nm=x.get('name') or x.get('nodeName'); P=((x.get('output') or x.get('outputs') or {}).get('result') or {}).get('people') or []
             if nm in('clay','surfe','forager','openmart'): take(nm,d,[(p.get('fullName') or p.get('full_name') or p.get('name'),p.get('jobTitle') or p.get('job_title') or p.get('title'),p.get('linkedInUrl') or p.get('linkedin_url') or p.get('url'),p.get('companyName') or p.get('org')) for p in P])
-    # ListMiner ran from its own code, which is not public. To add it, or any other tool, write extra.json: [{tool,domain,name,title,li,co}]
+    if os.path.exists('listminer/answers.jsonl'):   # from listminer.py
+        for d,r in {r['k']:r['r'] for r in map(json.loads,open('listminer/answers.jsonl'))}.items():
+            if d in C: take('listminer',d,[(p.get('full_name'),p.get('position'),p.get('linkedin_url'),'') for p in r.get('results') or []])
+    # to add another tool, write extra.json: [{tool,domain,name,title,li,co}]
     if os.path.exists('extra.json'): R+=json.load(open('extra.json'))
     return R
 if __name__=='__main__':
