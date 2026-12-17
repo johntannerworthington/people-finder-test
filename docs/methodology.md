@@ -10,11 +10,14 @@
 
 980 came from Google Maps and Google Search, and 220 from Apollo. Apollo is scored only on the 980. People Data Labs costs so much per company that it ran on every fifth one, 242 in all.
 
+**The second search** used 400 of these companies: 100 each with 51–200, 201–1,000, 1,001–10,000, and over 10,000 staff. 281 of them didn't come from Apollo, and Apollo is scored on those.
+
 ## What each tool was asked
 
 - The company website (or the name, when the tool only takes names), up to 10 job titles, and 3 people.
 - The titles differ by niche. They are in `code/titles.py`, with the words to leave out.
 - Every tool that accepts words to leave out got the same list. We removed those titles from everyone's answers too.
+- The second search used one list of 10 sales and marketing titles for every company, in `code/second_search/titles.py`.
 - **Openmart takes no job titles,** so it couldn't follow the same instructions.
 - **ListMiner matches titles broadly by design.** Most tools need every title typed out.
 - ListMiner has two sources, LinkedIn and the company's website. Its main row puts them together and still keeps 3 people per company.
@@ -50,5 +53,8 @@ The price to search these companies and get emails, divided by the right people 
 - Apollo's search hides last names until you pay, so some of its people couldn't be checked or emailed. That cost it 46 of 980 companies at most.
 - Everyone was capped at 3 people. Some tools can give more.
 - Each niche has 100 companies. A gap of a few points there can be luck.
-- We asked for owners and top executives. Sales and marketing managers weren't tested.
+- The second search was for people who lead sales or marketing. Managers without a director, head, VP or chief title didn't count.
+- The second search had no check for made-up job claims. The main search did, for owners and top executives.
+- We didn't limit the country. 13% of the names in ListMiner's main row were outside the US, and most of those were wrong. Counting only people in the US, 74% of its names were right instead of 68%, and the top five stayed in the same order.
+- **LocalPipe** gives one person per search, and so far we've only run the search for owners, so it isn't ranked. From that one try at 1,186 companies, it gave a right person with a working email at 33%, and 78% of its names were right.
 - Nothing was sent.

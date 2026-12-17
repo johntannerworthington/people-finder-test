@@ -21,7 +21,23 @@ A company counts as reached when the tool named a right person there and that pe
 - **The top two are close to a tie.** They miss different companies, and together they reach 66%.
 - **Best value: QuickEnrich.** Check its names before you send.
 - **Cleanest names: Descovo and Fiber AI.** They are also the best for companies over 1,000 staff.
+- **For sales and marketing leaders the order changes.** See the second table.
 - **Local businesses are hard.** The best tools reach 32% of them.
+
+### Sales and marketing leaders
+
+The table above is for owners and top executives. We ran a second search at 400 of the same companies, all with more than 50 staff, for titles like VP of Sales and Director of Marketing.
+
+| Tool | Companies reached | Names that were right | Cost per 1,000 people you can email |
+|---|---|---|---|
+| Lusha | 64% | 82% | $87 |
+| Descovo | 64% | 87% | $38 |
+| Fiber AI | 64% | 87% | $39 |
+| Data Legion | 60% | 83% | $26 |
+| Surfe | 60% | 73% | $21 |
+| ListMiner (15th of 27) | 51% | 77% | $27 |
+
+ListMiner reads titles in the order you type them, so "Director of Sales" misses people who write "Sales Director". If you use it for these jobs, type both.
 
 The full ranking is in `data/ranking.csv`, and `page/index.html` is the results page. Open it in a browser.
 
@@ -31,6 +47,7 @@ The full ranking is in `data/ranking.csv`, and `page/index.html` is the results 
 |---|---|
 | `data/companies.csv` | The 1,200 companies, with niche, size and where each came from |
 | `data/ranking.csv`, `by-niche.csv`, `by-size.csv`, `pairs.csv` | The results |
+| `data/sales-marketing-ranking.csv`, `companies-sales-marketing.json` | The second search: results and its 400 companies |
 | `data/results-by-company.csv` | Each tool at each company: how many people it named, how many were right, how many had a working email |
 | `docs/methodology.md` | How we tested, how we counted, and what the test can't tell you |
 | `code/` | The scripts |
@@ -62,6 +79,16 @@ python3 reach.py                   # the ranking
 All of it on 1,200 companies cost us about $540 on Treg, 3,100 Clay credits, and 3,500 Findymail emails. People Data Labs and Lusha were $250 of that, so leave them out if money is tight. The scripts save as they go, so you can stop and start again.
 
 **Clay tools** (Clay, Surfe, Forager, Openmart) need the Clay command line tool. Run `python3 clay_build.py` once, then `python3 clay_run.py 6`. `CCAP` is the most credits it may spend.
+
+**The second search** (sales and marketing leaders) runs in its own folder, so the answers don't mix:
+
+```bash
+bash code/second_search/setup.sh   # from the top folder of this repo
+export V=second                    # makes Treg treat these as new searches
+cd second-search/code              # then the same steps as above
+```
+
+It cost us about $155 on Treg and 555 Clay credits, plus about $9 to check the names. We left out Openmart, which takes no job titles, and People Data Labs, which costs too much.
 
 **To test another tool,** write its people to `code/extra.json` as a list of `{"tool","domain","name","title","li","co"}` and start from `people.py`. ListMiner goes in this way too. We ran it from its own code, which isn't public, but it has a [public API](https://listminer.com/docs/api).
 
