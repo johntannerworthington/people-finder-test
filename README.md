@@ -1,8 +1,8 @@
 # People finder test
 
-You have a company's website and the job titles you want. Which tool gives you the right person? We gave 29 tools the same 1,200 US companies, checked every name, and looked up a work email for the right ones. Run December 17, 2026.
+You have a company's website and the job titles you want. Which tool gives you the right person? We gave 30 tools the same 1,200 US companies, checked every name, and looked up a work email for the right ones. Run December 17, 2026.
 
-**We own ListMiner, one of the tools in this test.** Its results are here next to everyone else's, with the places it loses. Run the test yourself if you want to check us.
+**We own ListMiner, one of the tools in this test.** Its results are here next to everyone else's. Run the test yourself if you want to check us.
 
 ## What we found
 
@@ -18,7 +18,8 @@ A company counts as reached when the tool named a right person there and that pe
 | Surfe | 50% | 62% | $24 |
 | QuickEnrich | 48% | 67% | $13 |
 
-- **The top two are close to a tie.** They miss different companies, and together they reach 66%.
+- **Two tools together:** ListMiner and QuickEnrich reach 64% for $30 per 1,000 people. ListMiner and Openmart reach 66% for $87.
+- **All 30 tools sell emails,** some in the same step as the person and some as a second step. We ignored their own emails and used Findymail for everyone.
 - **Best value: QuickEnrich.** Check its names before you send.
 - **Cleanest names: Descovo and Fiber AI.** They are also the best for companies over 1,000 staff.
 - **For sales and marketing leaders the order changes.** See the second table.

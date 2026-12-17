@@ -44,6 +44,7 @@ ListMiner: LinkedIn + website,AI Ark,746,62.2
 Openmart,Prospeo,745,62.1
 ListMiner: LinkedIn + website,Blitz,745,62.1
 ListMiner: LinkedIn + website,CompanyEnrich,743,61.9
+ListMiner: LinkedIn + website,LocalPipe,742,61.8
 Openmart,CompanyEnrich,740,61.7
 ListMiner: LinkedIn + website,Leadsforge,740,61.7
 ListMiner: LinkedIn + website,GetLeads,740,61.7
@@ -52,10 +53,14 @@ Openmart,Forager,733,61.1
 ListMiner: LinkedIn + website,Forager,731,60.9
 Clay people search,QuickEnrich,723,60.2
 Lusha,QuickEnrich,722,60.2
+Clay people search,LocalPipe,722,60.2
 Fiber AI,QuickEnrich,721,60.1
 Descovo,QuickEnrich,721,60.1
 Surfe,QuickEnrich,719,59.9
+Fiber AI,LocalPipe,717,59.8
+Descovo,LocalPipe,716,59.7
 QuickEnrich,Findymail,715,59.6
+Openmart,LocalPipe,713,59.4
 QuickEnrich,Wiza,712,59.3
 Fiber AI,Crawl4AI,710,59.2
 ContactOut,QuickEnrich,710,59.2
@@ -65,11 +70,14 @@ Clay people search,LeadOcean,709,59.1
 Surfe,Crawl4AI,708,59.0
 Fiber AI,LeadOcean,708,59.0
 Descovo,LeadOcean,708,59.0
+Surfe,LocalPipe,705,58.8
 Lusha,Crawl4AI,705,58.8
+ContactOut,LocalPipe,698,58.2
 QuickEnrich,Ocean.io,697,58.1
 QuickEnrich,Data Legion,696,58.0
 ContactOut,Crawl4AI,695,57.9
 QuickEnrich,Dropleads,691,57.6
+Lusha,LocalPipe,691,57.6
 Surfe,ContactOut,690,57.5
 QuickEnrich,LeadMagic,690,57.5
 Findymail,Wiza,690,57.5
@@ -77,6 +85,7 @@ Clay people search,Data Legion,690,57.5
 Wiza,Crawl4AI,689,57.4
 Surfe,Lusha,689,57.4
 Lusha,LeadOcean,689,57.4
+QuickEnrich,LocalPipe,688,57.3
 QuickEnrich,AI Ark,688,57.3
 Findymail,Crawl4AI,688,57.3
 Fiber AI,Wiza,687,57.2
@@ -106,21 +115,27 @@ Fiber AI,Lusha,679,56.6
 Descovo,Lusha,679,56.6
 Clay people search,LeadMagic,679,56.6
 Findymail,Data Legion,678,56.5
+Findymail,LocalPipe,677,56.4
 ContactOut,Findymail,677,56.4
 Clay people search,Findymail,677,56.4
 Wiza,LeadMagic,676,56.3
 Fiber AI,LeadMagic,676,56.3
 Descovo,LeadMagic,675,56.2
+Wiza,LocalPipe,674,56.2
 Surfe,Dropleads,674,56.2
+Ocean.io,LocalPipe,674,56.2
 Fiber AI,ContactOut,674,56.2
+Crustdata,LocalPipe,674,56.2
 Clay people search,ContactOut,674,56.2
 Descovo,ContactOut,673,56.1
+Data Legion,LocalPipe,673,56.1
 ContactOut,Data Legion,673,56.1
 Surfe,Data Legion,672,56.0
 Surfe,Crustdata,672,56.0
 QuickEnrich,Icypeas,672,56.0
 Lusha,LeadMagic,672,56.0
 Lusha,Crustdata,672,56.0
+Icypeas,LocalPipe,672,56.0
 Dropleads,Crawl4AI,672,56.0
 Clay people search,Dropleads,672,56.0
 Wiza,Icypeas,670,55.8
@@ -131,6 +146,7 @@ Fiber AI,Dropleads,669,55.8
 Descovo,Dropleads,669,55.8
 Surfe,Blitz,668,55.7
 Icypeas,Crawl4AI,668,55.7
+Blitz,LocalPipe,668,55.7
 Wiza,LeadOcean,667,55.6
 Wiza,Dropleads,667,55.6
 Wiza,Crustdata,667,55.6
@@ -177,6 +193,7 @@ Descovo,Crustdata,657,54.8
 Descovo,AI Ark,657,54.8
 Fiber AI,GetLeads,656,54.7
 Descovo,GetLeads,656,54.7
+Dropleads,LocalPipe,655,54.6
 ContactOut,Dropleads,655,54.6
 Clay people search,AI Ark,655,54.6
 Clay people search,Prospeo,654,54.5
@@ -199,6 +216,7 @@ Clay people search,Blitz,651,54.2
 Wiza,Forager,650,54.2
 Data Legion,Icypeas,650,54.2
 Lusha,Leadsforge,649,54.1
+LeadMagic,LocalPipe,649,54.1
 Findymail,Blitz,649,54.1
 Crawl4AI,Leadsforge,649,54.1
 ContactOut,Hunter,649,54.1
@@ -225,10 +243,12 @@ Icypeas,LeadMagic,644,53.7
 Icypeas,Dropleads,644,53.7
 Findymail,AI Ark,644,53.7
 ContactOut,Crustdata,644,53.7
+AI Ark,LocalPipe,644,53.7
 Wiza,Leadsforge,643,53.6
 ContactOut,LeadMagic,643,53.6
 Ocean.io,Icypeas,642,53.5
 Lusha,GetLeads,642,53.5
+Crawl4AI,LocalPipe,642,53.5
 Wiza,Prospeo,641,53.4
 Wiza,Hunter,641,53.4
 Wiza,GetLeads,641,53.4
@@ -244,6 +264,7 @@ Crustdata,LeadOcean,639,53.2
 Fiber AI,CompanyEnrich,638,53.2
 Crustdata,LeadMagic,638,53.2
 Ocean.io,LeadMagic,637,53.1
+Leadsforge,LocalPipe,637,53.1
 LeadMagic,Dropleads,637,53.1
 Findymail,Prospeo,637,53.1
 Data Legion,AI Ark,637,53.1
@@ -277,6 +298,7 @@ Findymail,Hunter,623,51.9
 Crustdata,AI Ark,622,51.8
 Crustdata,Hunter,621,51.8
 ContactOut,Forager,621,51.8
+Prospeo,LocalPipe,620,51.7
 Findymail,CompanyEnrich,620,51.7
 Ocean.io,Prospeo,619,51.6
 Icypeas,GetLeads,619,51.6
@@ -286,6 +308,7 @@ Data Legion,Prospeo,618,51.5
 Data Legion,GetLeads,617,51.4
 LeadMagic,Hunter,616,51.3
 Descovo,Fiber AI,616,51.3
+CompanyEnrich,LocalPipe,616,51.3
 Blitz,Hunter,615,51.2
 AI Ark,LeadOcean,615,51.2
 Ocean.io,Leadsforge,613,51.1
@@ -310,6 +333,7 @@ LeadMagic,CompanyEnrich,603,50.2
 Ocean.io,Forager,602,50.2
 Leadsforge,LeadOcean,602,50.2
 Dropleads,GetLeads,602,50.2
+Hunter,LocalPipe,601,50.1
 LeadMagic,GetLeads,600,50.0
 Crustdata,Prospeo,599,49.9
 Crustdata,Blitz,599,49.9
@@ -319,8 +343,10 @@ AI Ark,CompanyEnrich,593,49.4
 Blitz,Prospeo,591,49.2
 AI Ark,Leadsforge,591,49.2
 Icypeas,Prospeo,589,49.1
+GetLeads,LocalPipe,589,49.1
 Hunter,LeadOcean,587,48.9
 Icypeas,CompanyEnrich,586,48.8
+Forager,LocalPipe,586,48.8
 Blitz,CompanyEnrich,586,48.8
 AI Ark,GetLeads,586,48.8
 Dropleads,Forager,585,48.8
@@ -339,6 +365,7 @@ Leadsforge,GetLeads,573,47.8
 CompanyEnrich,LeadOcean,568,47.3
 CompanyEnrich,GetLeads,568,47.3
 Blitz,Forager,563,46.9
+LocalPipe,LeadOcean,562,46.8
 Hunter,GetLeads,562,46.8
 Hunter,Forager,558,46.5
 Prospeo,Hunter,553,46.1

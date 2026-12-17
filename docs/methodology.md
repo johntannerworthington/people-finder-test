@@ -8,7 +8,7 @@
 - **600 nationwide companies:** 100 each of software, agencies, manufacturing, staffing, finance and logistics.
 - **200 big companies,** over 1,000 staff.
 
-980 came from Google Maps and Google Search, and 220 from Apollo. Apollo is scored only on the 980. People Data Labs costs so much per company that it ran on every fifth one, 242 in all.
+980 came from Google Maps and Google Search, and 220 from Apollo. Apollo is scored only on the 980. People Data Labs costs so much per company that it ran on every fifth one, 242 in all. LocalPipe ran on 1,186.
 
 **The second search** used 400 of these companies: 100 each with 51–200, 201–1,000, 1,001–10,000, and over 10,000 staff. 281 of them didn't come from Apollo, and Apollo is scored on those.
 
@@ -56,5 +56,5 @@ The price to search these companies and get emails, divided by the right people 
 - The second search was for people who lead sales or marketing. Managers without a director, head, VP or chief title didn't count.
 - The second search had no check for made-up job claims. The main search did, for owners and top executives.
 - We didn't limit the country. 13% of the names in ListMiner's main row were outside the US, and most of those were wrong. Counting only people in the US, 74% of its names were right instead of 68%, and the top five stayed in the same order.
-- **LocalPipe** gives one person per search, and so far we've only run the search for owners, so it isn't ranked. From that one try at 1,186 companies, it gave a right person with a working email at 33%, and 78% of its names were right.
+- **LocalPipe** gives one person per search. We only ran the search for owners, at 1,186 companies, before we lost access. The other tools could return 3 people, so its place in the ranking understates it.
 - Nothing was sent.
