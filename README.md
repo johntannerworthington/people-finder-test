@@ -18,7 +18,7 @@ A company counts as reached when the tool named a right person there and that pe
 | Surfe | 50% | 62% | $24 |
 | QuickEnrich | 48% | 67% | $13 |
 
-- **Two tools together:** ListMiner and QuickEnrich reach 64% for $30 per 1,000 people. ListMiner and Openmart reach 66% for $87.
+- **Both searches combined** (owners, and sales and marketing leaders, averaged): Descovo and Fiber AI 58%, Lusha 57%, ListMiner 55%.
 - **All 30 tools sell emails,** some in the same step as the person and some as a second step. We ignored their own emails and used Findymail for everyone.
 - **Best value: QuickEnrich.** Check its names before you send.
 - **Cleanest names: Descovo and Fiber AI.** They are also the best for companies over 1,000 staff.
