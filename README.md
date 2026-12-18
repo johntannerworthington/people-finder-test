@@ -1,6 +1,6 @@
 # People finder test
 
-You have a company's website and the job titles you want. Which tool gives you the right person? We gave 30 tools the same 1,200 US companies, checked every name, and looked up a work email for the right ones. Run December 17, 2026.
+You have a company's website and the job titles you want. Which tool gives you the right person? We gave 30 tools the same 1,200 US companies, checked every name, and looked up a work email for the right ones. Run December 17 and 18, 2026.
 
 **We own ListMiner, one of the tools in this test.** Its results are here next to everyone else's. Run the test yourself if you want to check us.
 
@@ -10,20 +10,19 @@ A company counts as reached when the tool named a right person there and that pe
 
 | Tool | Companies reached | Names that were right | Cost per 1,000 people you can email |
 |---|---|---|---|
-| Openmart | 57% | 77% | $98 |
-| Clay people search | 52% | 83% | $46 |
-| ListMiner | 52% | 60% | $26 |
-| Descovo | 51% | 83% | $39 |
-| Fiber AI | 51% | 83% | $39 |
-| Surfe | 50% | 62% | $24 |
-| QuickEnrich | 48% | 67% | $13 |
+| ListMiner | 63% | 77% | $25 |
+| Openmart | 58% | 78% | $96 |
+| Clay people search | 53% | 84% | $45 |
+| Descovo | 52% | 85% | $38 |
+| Fiber AI | 52% | 85% | $38 |
+| Surfe | 51% | 63% | $23 |
+| ContactOut | 50% | 77% | $47 |
 
-- **Both searches combined** (owners, and sales and marketing leaders, averaged): Descovo and Fiber AI 58%, Lusha 57%, Surfe 55%, Clay 54%. ListMiner is 8th at 51%.
-- **All 30 tools sell emails,** some in the same step as the person and some as a second step. We ignored their own emails and used Findymail for everyone.
-- **Best value: QuickEnrich.** Check its names before you send.
-- **Cleanest names: Descovo and Fiber AI.** They are also the best for companies over 1,000 staff.
-- **For sales and marketing leaders the order changes.** See the second table.
-- **Local businesses are hard.** The best two, Openmart and ListMiner, reach about 32% of them. ListMiner costs $24 per 1,000 people there and Openmart $124.
+- **Both searches combined** (owners, and sales and marketing leaders, averaged): ListMiner 65%, Descovo and Fiber AI 58%, Lusha 57%, Surfe 55%.
+- **All 30 tools sell emails,** some in the same step as the person and some as a second step. The main score ignores their own emails and uses Findymail for everyone. `data/own-emails.csv` has the score with each tool's own emails.
+- **Lowest cost with good reach: QuickEnrich.** Check its names before you send.
+- **Cleanest names: Descovo and Fiber AI.** They also reach the most companies over 1,000 staff (162 and 161 of 200, ListMiner 159).
+- **Local businesses are hard.** The best two, ListMiner and Openmart, reach about a third of them (134 and 131 of 400).
 
 ### Sales and marketing leaders
 
@@ -31,14 +30,16 @@ The table above is for owners and top executives. We ran a second search at 400 
 
 | Tool | Companies reached | Names that were right | Cost per 1,000 people you can email |
 |---|---|---|---|
+| ListMiner | 67% | 84% | $25 |
 | Lusha | 64% | 82% | $87 |
 | Descovo | 64% | 87% | $38 |
 | Fiber AI | 64% | 87% | $39 |
 | Data Legion | 60% | 83% | $26 |
 | Surfe | 60% | 73% | $21 |
-| ListMiner (17th of 27) | 50% | 79% | $25 |
 
-Two tips if you use ListMiner. It fills its spots from the top of your title list, so put the title you want most first. It also reads the words of a title in order, so "Director of Sales" misses people who write "Sales Director". Type both.
+### When we tested
+
+The test ran on December 17, 2026. That day ListMiner reached 54% of companies for owners and 50% for sales and marketing leaders. We then updated ListMiner with what the test showed us and ran it again on December 18, on the same companies. The ListMiner numbers here are from that second run. Every other tool's numbers are from December 17. The December 17 results are in this repo's history (commit `2c5f6cb`).
 
 The full ranking is in `data/ranking.csv`, and `page/index.html` is the results page. Open it in a browser.
 
@@ -50,10 +51,18 @@ The full ranking is in `data/ranking.csv`, and `page/index.html` is the results 
 | `data/ranking.csv`, `by-niche.csv`, `by-size.csv`, `pairs.csv` | The results |
 | `data/sales-marketing-ranking.csv`, `companies-sales-marketing.json` | The second search: results and its 400 companies |
 | `data/results-by-company.csv` | Each tool at each company: how many people it named, how many were right, how many had a working email |
+| `data/own-emails.csv` | The owners search again, each tool using its own emails |
+| `data/summary.json` | The headline numbers in one file, for scripts and agents |
 | `docs/methodology.md` | How we tested, how we counted, and what the test can't tell you |
+| `docs/how-each-tool-was-called.md` | The exact request every tool got, and where the calls were not identical |
+| `AGENTS.md` | Where to find each number, for an AI agent writing about this test |
 | `code/` | The scripts |
 
 There are no people in here, apart from businesses named after their owner. Names, emails and LinkedIn profiles stay on your own computer when you run it.
+
+## Will you get the same numbers?
+
+Close, not identical. Every tool's data changes daily, some tools answer the same request differently from one hour to the next, and the name checks are made by an AI model. To compare your run with ours, line by line, use `data/results-by-company.csv`: it has every tool at every company. The exact request each tool got is in `docs/how-each-tool-was-called.md`. If you think a tool was called unfairly, that file is the place to check, and we would like to hear it.
 
 ## Run it yourself
 
@@ -79,7 +88,7 @@ python3 reach.py                   # the ranking
 
 All of it on 1,200 companies cost us about $540 on Treg, 3,100 Clay credits, and 3,500 Findymail emails. People Data Labs and Lusha were $250 of that, so leave them out if money is tight. The scripts save as they go, so you can stop and start again.
 
-**ListMiner** runs on its [public API](https://listminer.com/docs/api). Run `python3 listminer.py 6` before `people.py`. All 1,200 companies used 2,936 tokens, about $29.
+**ListMiner** runs on its [public API](https://listminer.com/docs/api). Run `python3 listminer.py 6` before `people.py`. All 1,200 companies used about 3,300 tokens, about $33.
 
 **Clay tools** (Clay, Surfe, Forager, Openmart) need the Clay command line tool. Run `python3 clay_build.py` once, then `python3 clay_run.py 6`. `CCAP` is the most credits it may spend.
 

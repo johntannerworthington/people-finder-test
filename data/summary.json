@@ -1,0 +1,957 @@
+{
+ "title": "People finder rankings",
+ "page": "https://claude.ai/artifact/AXxogwtV2CaWm7P7Nd9WSE",
+ "repo": "https://github.com/johntannerworthington/people-finder-test",
+ "tested": "December 17, 2026. ListMiner was updated and run again on December 18, 2026, on the same companies; its numbers here are from that run.",
+ "score": "Percent of companies where the tool named a right person and that person has a working email. Up to 3 people per company. One email finder (Findymail) looked up every right person for every tool.",
+ "tools_tested": 30,
+ "owners": {
+  "what": "Owners and top executives, 1,200 US companies of every size",
+  "ranking": [
+   {
+    "tool": "ListMiner",
+    "website": "https://listminer.com/",
+    "companies": 1200,
+    "reached": 757,
+    "percent": 63.1,
+    "names_right_percent": 77,
+    "cost_per_1000_right_people_with_email": 25.16
+   },
+   {
+    "tool": "Openmart",
+    "website": "https://www.openmart.com/pricing",
+    "companies": 1200,
+    "reached": 696,
+    "percent": 58.0,
+    "names_right_percent": 78,
+    "cost_per_1000_right_people_with_email": 96.15
+   },
+   {
+    "tool": "Clay people search",
+    "website": "https://www.clay.com/pricing",
+    "companies": 1200,
+    "reached": 631,
+    "percent": 52.6,
+    "names_right_percent": 84,
+    "cost_per_1000_right_people_with_email": 45.2
+   },
+   {
+    "tool": "Descovo",
+    "website": "https://descovo.com/pricing",
+    "companies": 1200,
+    "reached": 622,
+    "percent": 51.8,
+    "names_right_percent": 85,
+    "cost_per_1000_right_people_with_email": 38.05
+   },
+   {
+    "tool": "Fiber AI",
+    "website": "https://www.fiber.ai/pricing",
+    "companies": 1200,
+    "reached": 622,
+    "percent": 51.8,
+    "names_right_percent": 85,
+    "cost_per_1000_right_people_with_email": 38.29
+   },
+   {
+    "tool": "Surfe",
+    "website": "https://www.surfe.com/pricing",
+    "companies": 1200,
+    "reached": 612,
+    "percent": 51.0,
+    "names_right_percent": 63,
+    "cost_per_1000_right_people_with_email": 23.47
+   },
+   {
+    "tool": "ContactOut",
+    "website": "https://contactout.com/pricing",
+    "companies": 1200,
+    "reached": 602,
+    "percent": 50.2,
+    "names_right_percent": 77,
+    "cost_per_1000_right_people_with_email": 46.63
+   },
+   {
+    "tool": "Lusha",
+    "website": "https://www.lusha.com/pricing/",
+    "companies": 1200,
+    "reached": 598,
+    "percent": 49.8,
+    "names_right_percent": 81,
+    "cost_per_1000_right_people_with_email": 112.47
+   },
+   {
+    "tool": "QuickEnrich",
+    "website": "https://quickenrich.io/pricing",
+    "companies": 1200,
+    "reached": 594,
+    "percent": 49.5,
+    "names_right_percent": 69,
+    "cost_per_1000_right_people_with_email": 12.56
+   },
+   {
+    "tool": "Ocean.io",
+    "website": "https://www.ocean.io/pricing",
+    "companies": 1200,
+    "reached": 577,
+    "percent": 48.1,
+    "names_right_percent": 71,
+    "cost_per_1000_right_people_with_email": 41.83
+   },
+   {
+    "tool": "Findymail",
+    "website": "https://www.findymail.com/pricing",
+    "companies": 1200,
+    "reached": 568,
+    "percent": 47.3,
+    "names_right_percent": 81,
+    "cost_per_1000_right_people_with_email": 40.82
+   },
+   {
+    "tool": "Data Legion",
+    "website": "https://www.datalegion.ai/pricing",
+    "companies": 1200,
+    "reached": 567,
+    "percent": 47.2,
+    "names_right_percent": 58,
+    "cost_per_1000_right_people_with_email": 36.31
+   },
+   {
+    "tool": "Wiza",
+    "website": "https://wiza.co/pricing",
+    "companies": 1200,
+    "reached": 563,
+    "percent": 46.9,
+    "names_right_percent": 66,
+    "cost_per_1000_right_people_with_email": 38.95
+   },
+   {
+    "tool": "Crustdata",
+    "website": "https://crustdata.com/pricing",
+    "companies": 1200,
+    "reached": 563,
+    "percent": 46.9,
+    "names_right_percent": 72,
+    "cost_per_1000_right_people_with_email": 29.26
+   },
+   {
+    "tool": "Blitz",
+    "website": "https://blitz-api.ai/pricing",
+    "companies": 1200,
+    "reached": 551,
+    "percent": 45.9,
+    "names_right_percent": 75,
+    "cost_per_1000_right_people_with_email": 13.32
+   },
+   {
+    "tool": "Apollo",
+    "website": "https://www.apollo.io/pricing",
+    "companies": 980,
+    "reached": 443,
+    "percent": 45.2,
+    "names_right_percent": 75,
+    "cost_per_1000_right_people_with_email": 12.45
+   },
+   {
+    "tool": "LeadMagic",
+    "website": "https://leadmagic.io/pricing",
+    "companies": 1200,
+    "reached": 541,
+    "percent": 45.1,
+    "names_right_percent": 64,
+    "cost_per_1000_right_people_with_email": 65.93
+   },
+   {
+    "tool": "Dropleads",
+    "website": "https://www.dropleads.io/",
+    "companies": 1200,
+    "reached": 541,
+    "percent": 45.1,
+    "names_right_percent": 58,
+    "cost_per_1000_right_people_with_email": 14.99
+   },
+   {
+    "tool": "Crawl4AI",
+    "website": "https://treg.to",
+    "companies": 1200,
+    "reached": 539,
+    "percent": 44.9,
+    "names_right_percent": 64,
+    "cost_per_1000_right_people_with_email": 18.61
+   },
+   {
+    "tool": "Icypeas",
+    "website": "https://www.icypeas.com/pricing",
+    "companies": 1200,
+    "reached": 538,
+    "percent": 44.8,
+    "names_right_percent": 77,
+    "cost_per_1000_right_people_with_email": 11.8
+   },
+   {
+    "tool": "AI Ark",
+    "website": "https://ai-ark.com/pricing",
+    "companies": 1200,
+    "reached": 525,
+    "percent": 43.8,
+    "names_right_percent": 51,
+    "cost_per_1000_right_people_with_email": 22.98
+   },
+   {
+    "tool": "Leadsforge",
+    "website": "https://www.leadsforge.ai/pricing",
+    "companies": 1200,
+    "reached": 500,
+    "percent": 41.7,
+    "names_right_percent": 65,
+    "cost_per_1000_right_people_with_email": 13.52
+   },
+   {
+    "tool": "People Data Labs",
+    "website": "https://www.peopledatalabs.com/pricing/person",
+    "companies": 242,
+    "reached": 92,
+    "percent": 38.0,
+    "names_right_percent": 52,
+    "cost_per_1000_right_people_with_email": 867.66
+   },
+   {
+    "tool": "CompanyEnrich",
+    "website": "https://companyenrich.com/pricing",
+    "companies": 1200,
+    "reached": 454,
+    "percent": 37.8,
+    "names_right_percent": 65,
+    "cost_per_1000_right_people_with_email": 78.15
+   },
+   {
+    "tool": "Prospeo",
+    "website": "https://prospeo.io/pricing",
+    "companies": 1200,
+    "reached": 448,
+    "percent": 37.3,
+    "names_right_percent": 48,
+    "cost_per_1000_right_people_with_email": 44.02
+   },
+   {
+    "tool": "Hunter",
+    "website": "https://hunter.io/pricing",
+    "companies": 1200,
+    "reached": 436,
+    "percent": 36.3,
+    "names_right_percent": 60,
+    "cost_per_1000_right_people_with_email": 36.86
+   },
+   {
+    "tool": "GetLeads",
+    "website": "https://www.getleads.io/pricing/",
+    "companies": 1200,
+    "reached": 430,
+    "percent": 35.8,
+    "names_right_percent": 48,
+    "cost_per_1000_right_people_with_email": 22.0
+   },
+   {
+    "tool": "Forager",
+    "website": "https://forager.ai/pricing",
+    "companies": 1200,
+    "reached": 415,
+    "percent": 34.6,
+    "names_right_percent": 72,
+    "cost_per_1000_right_people_with_email": 32.81
+   },
+   {
+    "tool": "LocalPipe",
+    "website": "https://localpipe.io/",
+    "companies": 1186,
+    "reached": 395,
+    "percent": 33.3,
+    "names_right_percent": 79,
+    "cost_per_1000_right_people_with_email": 19.76
+   },
+   {
+    "tool": "LeadOcean",
+    "website": "https://leadocean.io/pricing",
+    "companies": 1200,
+    "reached": 393,
+    "percent": 32.8,
+    "names_right_percent": 35,
+    "cost_per_1000_right_people_with_email": 34.52
+   }
+  ]
+ },
+ "sales_marketing": {
+  "what": "Sales and marketing leaders, 400 companies with more than 50 staff",
+  "ranking": [
+   {
+    "tool": "ListMiner",
+    "website": "https://listminer.com/",
+    "companies": 400,
+    "reached": 267,
+    "percent": 66.8,
+    "names_right_percent": 84,
+    "cost_per_1000_right_people_with_email": 24.78
+   },
+   {
+    "tool": "Lusha",
+    "website": "https://www.lusha.com/pricing/",
+    "companies": 400,
+    "reached": 258,
+    "percent": 64.5,
+    "names_right_percent": 82,
+    "cost_per_1000_right_people_with_email": 87.06
+   },
+   {
+    "tool": "Descovo",
+    "website": "https://descovo.com/pricing",
+    "companies": 400,
+    "reached": 256,
+    "percent": 64.0,
+    "names_right_percent": 87,
+    "cost_per_1000_right_people_with_email": 38.49
+   },
+   {
+    "tool": "Fiber AI",
+    "website": "https://www.fiber.ai/pricing",
+    "companies": 400,
+    "reached": 255,
+    "percent": 63.8,
+    "names_right_percent": 87,
+    "cost_per_1000_right_people_with_email": 38.82
+   },
+   {
+    "tool": "Data Legion",
+    "website": "https://www.datalegion.ai/pricing",
+    "companies": 400,
+    "reached": 241,
+    "percent": 60.2,
+    "names_right_percent": 83,
+    "cost_per_1000_right_people_with_email": 26.28
+   },
+   {
+    "tool": "Surfe",
+    "website": "https://www.surfe.com/pricing",
+    "companies": 400,
+    "reached": 238,
+    "percent": 59.5,
+    "names_right_percent": 73,
+    "cost_per_1000_right_people_with_email": 21.22
+   },
+   {
+    "tool": "AI Ark",
+    "website": "https://ai-ark.com/pricing",
+    "companies": 400,
+    "reached": 230,
+    "percent": 57.5,
+    "names_right_percent": 81,
+    "cost_per_1000_right_people_with_email": 14.86
+   },
+   {
+    "tool": "ContactOut",
+    "website": "https://contactout.com/pricing",
+    "companies": 400,
+    "reached": 230,
+    "percent": 57.5,
+    "names_right_percent": 81,
+    "cost_per_1000_right_people_with_email": 48.64
+   },
+   {
+    "tool": "Apollo",
+    "website": "https://www.apollo.io/pricing",
+    "companies": 281,
+    "reached": 160,
+    "percent": 56.9,
+    "names_right_percent": 78,
+    "cost_per_1000_right_people_with_email": 12.24
+   },
+   {
+    "tool": "Crawl4AI",
+    "website": "https://treg.to",
+    "companies": 400,
+    "reached": 226,
+    "percent": 56.5,
+    "names_right_percent": 68,
+    "cost_per_1000_right_people_with_email": 17.06
+   },
+   {
+    "tool": "Clay people search",
+    "website": "https://www.clay.com/pricing",
+    "companies": 400,
+    "reached": 223,
+    "percent": 55.8,
+    "names_right_percent": 87,
+    "cost_per_1000_right_people_with_email": 48.34
+   },
+   {
+    "tool": "Blitz",
+    "website": "https://blitz-api.ai/pricing",
+    "companies": 400,
+    "reached": 209,
+    "percent": 52.2,
+    "names_right_percent": 84,
+    "cost_per_1000_right_people_with_email": 11.96
+   },
+   {
+    "tool": "Leadsforge",
+    "website": "https://www.leadsforge.ai/pricing",
+    "companies": 400,
+    "reached": 206,
+    "percent": 51.5,
+    "names_right_percent": 80,
+    "cost_per_1000_right_people_with_email": 10.92
+   },
+   {
+    "tool": "Findymail",
+    "website": "https://www.findymail.com/pricing",
+    "companies": 400,
+    "reached": 206,
+    "percent": 51.5,
+    "names_right_percent": 72,
+    "cost_per_1000_right_people_with_email": 44.43
+   },
+   {
+    "tool": "QuickEnrich",
+    "website": "https://quickenrich.io/pricing",
+    "companies": 400,
+    "reached": 205,
+    "percent": 51.2,
+    "names_right_percent": 74,
+    "cost_per_1000_right_people_with_email": 11.57
+   },
+   {
+    "tool": "Crustdata",
+    "website": "https://crustdata.com/pricing",
+    "companies": 400,
+    "reached": 204,
+    "percent": 51.0,
+    "names_right_percent": 87,
+    "cost_per_1000_right_people_with_email": 25.05
+   },
+   {
+    "tool": "Ocean.io",
+    "website": "https://www.ocean.io/pricing",
+    "companies": 400,
+    "reached": 201,
+    "percent": 50.2,
+    "names_right_percent": 89,
+    "cost_per_1000_right_people_with_email": 35.59
+   },
+   {
+    "tool": "Icypeas",
+    "website": "https://www.icypeas.com/pricing",
+    "companies": 400,
+    "reached": 197,
+    "percent": 49.2,
+    "names_right_percent": 84,
+    "cost_per_1000_right_people_with_email": 10.95
+   },
+   {
+    "tool": "Wiza",
+    "website": "https://wiza.co/pricing",
+    "companies": 400,
+    "reached": 197,
+    "percent": 49.2,
+    "names_right_percent": 81,
+    "cost_per_1000_right_people_with_email": 32.37
+   },
+   {
+    "tool": "LeadMagic",
+    "website": "https://leadmagic.io/pricing",
+    "companies": 400,
+    "reached": 196,
+    "percent": 49.0,
+    "names_right_percent": 81,
+    "cost_per_1000_right_people_with_email": 55.35
+   },
+   {
+    "tool": "CompanyEnrich",
+    "website": "https://companyenrich.com/pricing",
+    "companies": 400,
+    "reached": 193,
+    "percent": 48.2,
+    "names_right_percent": 77,
+    "cost_per_1000_right_people_with_email": 58.4
+   },
+   {
+    "tool": "Prospeo",
+    "website": "https://prospeo.io/pricing",
+    "companies": 400,
+    "reached": 183,
+    "percent": 45.8,
+    "names_right_percent": 77,
+    "cost_per_1000_right_people_with_email": 30.18
+   },
+   {
+    "tool": "Hunter",
+    "website": "https://hunter.io/pricing",
+    "companies": 400,
+    "reached": 181,
+    "percent": 45.2,
+    "names_right_percent": 74,
+    "cost_per_1000_right_people_with_email": 29.49
+   },
+   {
+    "tool": "Dropleads",
+    "website": "https://www.dropleads.io/",
+    "companies": 400,
+    "reached": 169,
+    "percent": 42.2,
+    "names_right_percent": 59,
+    "cost_per_1000_right_people_with_email": 14.5
+   },
+   {
+    "tool": "LeadOcean",
+    "website": "https://leadocean.io/pricing",
+    "companies": 400,
+    "reached": 165,
+    "percent": 41.2,
+    "names_right_percent": 56,
+    "cost_per_1000_right_people_with_email": 21.58
+   },
+   {
+    "tool": "GetLeads",
+    "website": "https://www.getleads.io/pricing/",
+    "companies": 400,
+    "reached": 161,
+    "percent": 40.2,
+    "names_right_percent": 57,
+    "cost_per_1000_right_people_with_email": 21.05
+   },
+   {
+    "tool": "Forager",
+    "website": "https://forager.ai/pricing",
+    "companies": 400,
+    "reached": 154,
+    "percent": 38.5,
+    "names_right_percent": 81,
+    "cost_per_1000_right_people_with_email": 27.95
+   }
+  ]
+ },
+ "combined": {
+  "what": "Average of the two scores, tools that ran in both searches",
+  "ranking": [
+   {
+    "tool": "ListMiner",
+    "percent": 64.9,
+    "parts": "63% and 67%",
+    "cost": 24.97
+   },
+   {
+    "tool": "Descovo",
+    "percent": 57.9,
+    "parts": "52% and 64%",
+    "cost": 38.27
+   },
+   {
+    "tool": "Fiber AI",
+    "percent": 57.8,
+    "parts": "52% and 64%",
+    "cost": 38.55
+   },
+   {
+    "tool": "Lusha",
+    "percent": 57.2,
+    "parts": "50% and 64%",
+    "cost": 99.76
+   },
+   {
+    "tool": "Surfe",
+    "percent": 55.2,
+    "parts": "51% and 60%",
+    "cost": 22.34
+   },
+   {
+    "tool": "Clay people search",
+    "percent": 54.2,
+    "parts": "53% and 56%",
+    "cost": 46.77
+   },
+   {
+    "tool": "ContactOut",
+    "percent": 53.8,
+    "parts": "50% and 58%",
+    "cost": 47.64
+   },
+   {
+    "tool": "Data Legion",
+    "percent": 53.8,
+    "parts": "47% and 60%",
+    "cost": 31.3
+   },
+   {
+    "tool": "Apollo",
+    "percent": 51.1,
+    "parts": "45% and 57%",
+    "cost": 12.35
+   },
+   {
+    "tool": "Crawl4AI",
+    "percent": 50.7,
+    "parts": "45% and 56%",
+    "cost": 17.83
+   },
+   {
+    "tool": "AI Ark",
+    "percent": 50.6,
+    "parts": "44% and 58%",
+    "cost": 18.92
+   },
+   {
+    "tool": "QuickEnrich",
+    "percent": 50.4,
+    "parts": "50% and 51%",
+    "cost": 12.06
+   },
+   {
+    "tool": "Findymail",
+    "percent": 49.4,
+    "parts": "47% and 52%",
+    "cost": 42.62
+   },
+   {
+    "tool": "Ocean.io",
+    "percent": 49.2,
+    "parts": "48% and 50%",
+    "cost": 38.71
+   },
+   {
+    "tool": "Blitz",
+    "percent": 49.1,
+    "parts": "46% and 52%",
+    "cost": 12.64
+   },
+   {
+    "tool": "Crustdata",
+    "percent": 49.0,
+    "parts": "47% and 51%",
+    "cost": 27.16
+   },
+   {
+    "tool": "Wiza",
+    "percent": 48.1,
+    "parts": "47% and 49%",
+    "cost": 35.66
+   },
+   {
+    "tool": "LeadMagic",
+    "percent": 47.0,
+    "parts": "45% and 49%",
+    "cost": 60.64
+   },
+   {
+    "tool": "Icypeas",
+    "percent": 47.0,
+    "parts": "45% and 49%",
+    "cost": 11.38
+   },
+   {
+    "tool": "Leadsforge",
+    "percent": 46.6,
+    "parts": "42% and 52%",
+    "cost": 12.22
+   },
+   {
+    "tool": "Dropleads",
+    "percent": 43.7,
+    "parts": "45% and 42%",
+    "cost": 14.74
+   },
+   {
+    "tool": "CompanyEnrich",
+    "percent": 43.0,
+    "parts": "38% and 48%",
+    "cost": 68.28
+   },
+   {
+    "tool": "Prospeo",
+    "percent": 41.5,
+    "parts": "37% and 46%",
+    "cost": 37.1
+   },
+   {
+    "tool": "Hunter",
+    "percent": 40.8,
+    "parts": "36% and 45%",
+    "cost": 33.18
+   },
+   {
+    "tool": "GetLeads",
+    "percent": 38.0,
+    "parts": "36% and 40%",
+    "cost": 21.53
+   },
+   {
+    "tool": "LeadOcean",
+    "percent": 37.0,
+    "parts": "33% and 41%",
+    "cost": 28.05
+   },
+   {
+    "tool": "Forager",
+    "percent": 36.5,
+    "parts": "35% and 38%",
+    "cost": 30.38
+   }
+  ]
+ },
+ "own_emails": {
+  "what": "Owners search, each tool using its own emails",
+  "ranking": [
+   {
+    "tool": "ListMiner",
+    "reached": 764,
+    "companies": 1200,
+    "percent": 63.7
+   },
+   {
+    "tool": "Openmart",
+    "reached": 732,
+    "companies": 1200,
+    "percent": 61.0
+   },
+   {
+    "tool": "Fiber AI",
+    "reached": 653,
+    "companies": 1200,
+    "percent": 54.4
+   },
+   {
+    "tool": "Descovo",
+    "reached": 648,
+    "companies": 1200,
+    "percent": 54.0
+   },
+   {
+    "tool": "Clay people search",
+    "reached": 631,
+    "companies": 1200,
+    "percent": 52.6
+   },
+   {
+    "tool": "Wiza",
+    "reached": 618,
+    "companies": 1200,
+    "percent": 51.5
+   },
+   {
+    "tool": "Lusha",
+    "reached": 592,
+    "companies": 1200,
+    "percent": 49.3
+   },
+   {
+    "tool": "Apollo",
+    "reached": 467,
+    "companies": 980,
+    "percent": 47.7
+   },
+   {
+    "tool": "QuickEnrich",
+    "reached": 569,
+    "companies": 1200,
+    "percent": 47.4
+   },
+   {
+    "tool": "Findymail",
+    "reached": 568,
+    "companies": 1200,
+    "percent": 47.3
+   },
+   {
+    "tool": "ContactOut",
+    "reached": 556,
+    "companies": 1200,
+    "percent": 46.3
+   },
+   {
+    "tool": "Data Legion",
+    "reached": 539,
+    "companies": 1200,
+    "percent": 44.9
+   },
+   {
+    "tool": "Leadsforge",
+    "reached": 519,
+    "companies": 1200,
+    "percent": 43.2
+   },
+   {
+    "tool": "Blitz",
+    "reached": 498,
+    "companies": 1200,
+    "percent": 41.5
+   },
+   {
+    "tool": "Dropleads",
+    "reached": 475,
+    "companies": 1200,
+    "percent": 39.6
+   },
+   {
+    "tool": "AI Ark",
+    "reached": 471,
+    "companies": 1200,
+    "percent": 39.2
+   },
+   {
+    "tool": "LeadMagic",
+    "reached": 470,
+    "companies": 1200,
+    "percent": 39.2
+   },
+   {
+    "tool": "Prospeo",
+    "reached": 456,
+    "companies": 1200,
+    "percent": 38.0
+   },
+   {
+    "tool": "Hunter",
+    "reached": 436,
+    "companies": 1200,
+    "percent": 36.3
+   },
+   {
+    "tool": "People Data Labs",
+    "reached": 86,
+    "companies": 242,
+    "percent": 35.5
+   },
+   {
+    "tool": "Icypeas",
+    "reached": 412,
+    "companies": 1200,
+    "percent": 34.3
+   },
+   {
+    "tool": "Forager",
+    "reached": 400,
+    "companies": 1200,
+    "percent": 33.3
+   },
+   {
+    "tool": "Crawl4AI",
+    "reached": 374,
+    "companies": 1200,
+    "percent": 31.2
+   },
+   {
+    "tool": "GetLeads",
+    "reached": 359,
+    "companies": 1200,
+    "percent": 29.9
+   },
+   {
+    "tool": "CompanyEnrich",
+    "reached": 342,
+    "companies": 1200,
+    "percent": 28.5
+   },
+   {
+    "tool": "LeadOcean",
+    "reached": 300,
+    "companies": 1200,
+    "percent": 25.0
+   }
+  ]
+ },
+ "local_businesses": {
+  "what": "400 local businesses (heating and air, dentists, law firms, property managers), owners search",
+  "ranking": [
+   {
+    "tool": "ListMiner",
+    "reached": 134,
+    "companies": 400
+   },
+   {
+    "tool": "Openmart",
+    "reached": 131,
+    "companies": 400
+   },
+   {
+    "tool": "LocalPipe",
+    "reached": 98,
+    "companies": 400
+   },
+   {
+    "tool": "QuickEnrich",
+    "reached": 97,
+    "companies": 400
+   },
+   {
+    "tool": "LeadOcean",
+    "reached": 80,
+    "companies": 400
+   },
+   {
+    "tool": "Crawl4AI",
+    "reached": 75,
+    "companies": 400
+   },
+   {
+    "tool": "ContactOut",
+    "reached": 72,
+    "companies": 400
+   },
+   {
+    "tool": "Apollo",
+    "reached": 70,
+    "companies": 400
+   }
+  ]
+ },
+ "big_companies": {
+  "what": "200 companies with over 1,000 staff, owners search",
+  "ranking": [
+   {
+    "tool": "Descovo",
+    "reached": 162,
+    "companies": 200
+   },
+   {
+    "tool": "Fiber AI",
+    "reached": 161,
+    "companies": 200
+   },
+   {
+    "tool": "ListMiner",
+    "reached": 159,
+    "companies": 200
+   },
+   {
+    "tool": "Clay people search",
+    "reached": 155,
+    "companies": 200
+   },
+   {
+    "tool": "Surfe",
+    "reached": 153,
+    "companies": 200
+   },
+   {
+    "tool": "Apollo",
+    "reached": 147,
+    "companies": 200
+   },
+   {
+    "tool": "Wiza",
+    "reached": 146,
+    "companies": 200
+   },
+   {
+    "tool": "Openmart",
+    "reached": 144,
+    "companies": 200
+   }
+  ]
+ },
+ "files": {
+  "data/ranking.csv": "owners search, every tool",
+  "data/sales-marketing-ranking.csv": "sales and marketing search",
+  "data/own-emails.csv": "own-email score",
+  "data/by-niche.csv": "owners search by niche, percent",
+  "data/by-size.csv": "owners search by company size, percent",
+  "data/results-by-company.csv": "every tool at every company"
+ }
+}
